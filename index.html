@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <body>
-    <p id="text">Hello</p>
+    <p id="text">Hello JavaScript</p>
     <button id="btn">Change Text</button>
 
     <script>
@@ -9,7 +9,8 @@
       const btn = document.getElementById("btn");
 
       btn.addEventListener("click", () => {
-        text.innerText = "Hello JavaScript";
+        text.innerText = "Hello JavaScript!";
+        text.style.color = "red"; // إضافة تغيير اللون
       });
     </script>
   </body>
